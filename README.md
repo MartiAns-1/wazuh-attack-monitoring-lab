@@ -1,6 +1,6 @@
 # Wazuh Attack Monitoring Lab
 
-**SOC Analyst Bootcamp · Team Sentinel · Author: Deo**
+**SOC Analsyt bootcamp**
 
 I discovered that Wazuh sees an account-creation and privilege-escalation attack even with default logging, but it only tells the full story once Sysmon (Windows) and Auditd (Linux) are added. I built a small Wazuh lab, ran the same attack twice, and read the results from the Wazuh dashboard, not from the terminals.
 
